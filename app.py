@@ -110,7 +110,14 @@ def collect_recipes(term, category, limit):
 setup_database()
 st.title("🍳 Kitchen Management System")
 st.caption("Recipes • Inventory • Ordering • Waste • Food Cost")
-tabs = st.tabs(["Recipe Finder", "My Cookbook", "Add Recipe", "Inventory", "Orders", "Waste", "Inventory Sheet", "Food Cost"])
+tabs = st.tabs([
+    "📚 Master Cookbook",
+    "📦 Inventory",
+    "🧾 Orders",
+    "🗑️ Waste",
+    "📋 Inventory Sheet",
+    "💲 Food Cost"
+])
 
 # ---------- RECIPE FINDER ----------
 with tabs[0]:
