@@ -2,7 +2,14 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+cookbook-env/
+.env
+.streamlit/secrets.toml
 # C extensions
 *.so
 
