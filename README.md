@@ -1,0 +1,1 @@
+# Kitchen_Management_System-app.py-requirements.txt-README.md-.gitignore
